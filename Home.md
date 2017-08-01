@@ -35,6 +35,9 @@ Image restored by `snp()`:
 
 The [Peak signal-to-noise-ratio](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio "Visit wikipedia") for case 1 is `28.9179` dB and `26.6921` dB for case 2.
 
+# Note
+
+All images are available to be viewed in full scale, via the `wikiImages` folder. An example file is available for reproducing the result.
 
 # Reference
 * __P. Syamala JayasreeParu RajPradeep KumarRajesh SiddavatamEmail authorS. P. Ghrera, Signal, Image and Video Processing
